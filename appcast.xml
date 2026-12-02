@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Mutt</title>
         <item>
-            <title>0.1.39</title>
-            <pubDate>Wed, 02 Dec 2026 01:01:02 +0000</pubDate>
-            <sparkle:version>1039</sparkle:version>
-            <sparkle:shortVersionString>0.1.39</sparkle:shortVersionString>
+            <title>0.1.40</title>
+            <pubDate>Wed, 02 Dec 2026 20:49:03 +0000</pubDate>
+            <sparkle:version>1040</sparkle:version>
+            <sparkle:shortVersionString>0.1.40</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/nguyensomniac/mutt-releases/releases/download/macos-v0.1.39/Mutt-0.1.39-macos-arm64.zip" length="8136845" type="application/octet-stream" sparkle:edSignature="z717L67I1aRoyFGnzdC7Sk2F3N61W8zAHV5iBrlfghbB8ZmDB5ESAwich4kwjFi+F3R24nrS+l4GyXdTB8vQAQ=="></enclosure>
+            <enclosure url="https://github.com/nguyensomniac/mutt-releases/releases/download/macos-v0.1.40/Mutt-0.1.40-macos-arm64.zip" length="8165068" type="application/octet-stream" sparkle:edSignature="fAam3pX4gHOsPY1JMBiiWSHMydNVnC4DwvIMNVotPzA0J6vpAtaYR1dYlkqUeldzXb3nydLSOhWCVO9kj9NGDg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: GakRe5/k3cLIrmn+GE5TdaVxVqJBe/YYENt87fLa4y+V8knPQBxxeHMWmEdvUED0Ja0l57Q9CcQ/3zbD2RZJCA==
+edSignature: NRWqqpj4G5PVGbNSXoQppITXtc200U3b8jdhdxx0MBw3b05jxcP9RINpq4V1rkP8+/IUcMgeBta3hmQ1cJy9Bg==
 length: 1147
 -->
